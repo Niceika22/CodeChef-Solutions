@@ -4,8 +4,8 @@ Every accepted solution is pushed here automatically by the CP Sync browser exte
 
 | Platform | Solved |
 |---|--:|
-| [CodeChef](Platforms/CodeChef) | 50 |
-| **Total** | **50** |
+| [CodeChef](Platforms/CodeChef) | 51 |
+| **Total** | **51** |
 
 ## Layout
 
@@ -24,6 +24,6 @@ Every accepted solution is pushed here automatically by the CP Sync browser exte
 | 5 | [STRTONUM - Convert string to number](https://www.codechef.com/practice/course/strings-intermediate/STRINGSP02/problems/STRTONUM) | CodeChef | 750 | Untagged | [java](Solutions/CodeChef/STRTONUM%20-%20Convert%20string%20to%20number.java) | 2026-12-23 |
 | 6 | [LAPIN - Lapindromes](https://www.codechef.com/practice/course/strings-intermediate/STRINGSP02/problems/LAPIN) | CodeChef | 1159 | Untagged | [java](Solutions/CodeChef/LAPIN%20-%20Lapindromes.java) | 2026-12-23 |
 | 7 | [DNASTORAGE - DNA Storage](https://www.codechef.com/practice/course/strings/STRINGS/problems/DNASTORAGE) | CodeChef | 801 | Untagged | [java](Solutions/CodeChef/DNASTORAGE%20-%20DNA%20Storage.java) | 2026-12-23 |
-| 8 | [WCC - World Chess Championship](https://www.codechef.com/practice/course/strings/STRINGS/problems/WCC) | CodeChef | 935 | Untagged | [java](Solutions/CodeChef/WCC%20-%20World%20Chess%20Championship.java) | 2026-12-23 |
-| 9 | [SEARCHINARR - Search an element in an array](https://www.codechef.com/practice/course/arrays/ARRAYS/problems/SEARCHINARR) | CodeChef | 600 | Untagged | [java](Solutions/CodeChef/SEARCHINARR%20-%20Search%20an%20element%20in%20an%20array.java) | 2026-12-22 |
-| 10 | [PRB01 - Primality Test](https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/PRB01) | CodeChef | 850 | Untagged | [java](Solutions/CodeChef/PRB01%20-%20Primality%20Test.java) | 2026-12-22 |
+| 8 | [VALIDANAGRAM - Valid Anagram](https://www.codechef.com/practice/course/strings/STRINGS/problems/VALIDANAGRAM) | CodeChef | 850 | Untagged | [java](Solutions/CodeChef/VALIDANAGRAM%20-%20Valid%20Anagram.java) | 2026-12-23 |
+| 9 | [WCC - World Chess Championship](https://www.codechef.com/practice/course/strings/STRINGS/problems/WCC) | CodeChef | 935 | Untagged | [java](Solutions/CodeChef/WCC%20-%20World%20Chess%20Championship.java) | 2026-12-23 |
+| 10 | [SEARCHINARR - Search an element in an array](https://www.codechef.com/practice/course/arrays/ARRAYS/problems/SEARCHINARR) | CodeChef | 600 | Untagged | [java](Solutions/CodeChef/SEARCHINARR%20-%20Search%20an%20element%20in%20an%20array.java) | 2026-12-22 |

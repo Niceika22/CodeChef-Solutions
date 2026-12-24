@@ -950,6 +950,25 @@
       "firstSolved": "2026-12-23",
       "lastSolved": "2026-12-23",
       "lastSolvedAt": "2026-12-23T15:54:04.000Z"
+    },
+    "codechef:VALIDANAGRAM": {
+      "platform": "codechef",
+      "id": "VALIDANAGRAM",
+      "name": "Valid Anagram",
+      "url": "https://www.codechef.com/practice/course/strings/STRINGS/problems/VALIDANAGRAM",
+      "difficulty": 850,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/VALIDANAGRAM - Valid Anagram.java"
+      },
+      "codeHash": {
+        "java": "d819a99a"
+      },
+      "firstSolved": "2026-12-23",
+      "lastSolved": "2026-12-23",
+      "lastSolvedAt": "2026-12-23T15:35:11.000Z"
     }
   },
   "generatedFiles": [

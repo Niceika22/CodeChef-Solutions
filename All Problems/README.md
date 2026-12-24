@@ -1,15 +1,15 @@
 # All Problems
 
-50 solved across 1 platform
+51 solved across 1 platform
 
 ## By Platform
 
 | Platform | Solved |
 |---|--:|
-| [CodeChef](../All%20Problems/By%20Platform/CodeChef.md) | 50 |
+| [CodeChef](../All%20Problems/By%20Platform/CodeChef.md) | 51 |
 
 ## By Topic
 
 | Topic | Solved |
 |---|--:|
-| [Untagged](../All%20Problems/By%20Topic/Untagged.md) | 50 |
+| [Untagged](../All%20Problems/By%20Topic/Untagged.md) | 51 |

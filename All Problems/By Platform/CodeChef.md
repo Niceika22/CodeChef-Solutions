@@ -1,6 +1,6 @@
 # All problems — CodeChef
 
-50 problems
+51 problems
 
 | # | Problem | Difficulty | Topics | Solution | Solved |
 |--:|---|---|---|---|---|
@@ -48,9 +48,10 @@
 | 42 | [REVERSEWORD - Reverse Words in a String](https://www.codechef.com/practice/course/strings-intermediate/STRINGSP02/problems/REVERSEWORD) | 850 | Untagged | [java](../../Solutions/CodeChef/REVERSEWORD%20-%20Reverse%20Words%20in%20a%20String.java) | 2026-12-23 |
 | 43 | [ROTATESTRING - Rotate String](https://www.codechef.com/practice/course/strings-intermediate/STRINGSP02/problems/ROTATESTRING) | 850 | Untagged | [java](../../Solutions/CodeChef/ROTATESTRING%20-%20Rotate%20String.java) | 2026-12-23 |
 | 44 | [TITLECASE - Convert String to Title Case](https://www.codechef.com/practice/course/strings/STRINGS/problems/TITLECASE) | 850 | Untagged | [java](../../Solutions/CodeChef/TITLECASE%20-%20Convert%20String%20to%20Title%20Case.java) | 2026-12-21 |
-| 45 | [LARGESECOND - Largest and Second Largest](https://www.codechef.com/practice/course/arrays/ARRAYS/problems/LARGESECOND) | 928 | Untagged | [java](../../Solutions/CodeChef/LARGESECOND%20-%20Largest%20and%20Second%20Largest.java) | 2026-12-18 |
-| 46 | [WCC - World Chess Championship](https://www.codechef.com/practice/course/strings/STRINGS/problems/WCC) | 935 | Untagged | [java](../../Solutions/CodeChef/WCC%20-%20World%20Chess%20Championship.java) | 2026-12-23 |
-| 47 | [SQUIDRULE - The Squid Game](https://www.codechef.com/practice/course/arrays/ARRAYS/problems/SQUIDRULE) | 970 | Untagged | [java](../../Solutions/CodeChef/SQUIDRULE%20-%20The%20Squid%20Game.java) | 2026-12-18 |
-| 48 | [DOLL - Red Light, Green Light](https://www.codechef.com/practice/course/arrays/ARRAYS/problems/DOLL) | 984 | Untagged | [java](../../Solutions/CodeChef/DOLL%20-%20Red%20Light%2C%20Green%20Light.java) | 2026-12-18 |
-| 49 | [LAPIN - Lapindromes](https://www.codechef.com/practice/course/strings-intermediate/STRINGSP02/problems/LAPIN) | 1159 | Untagged | [java](../../Solutions/CodeChef/LAPIN%20-%20Lapindromes.java) | 2026-12-23 |
-| 50 | [PASSWD - Password](https://www.codechef.com/practice/course/strings-intermediate/STRINGSP02/problems/PASSWD) | 1470 | Untagged | [java](../../Solutions/CodeChef/PASSWD%20-%20Password.java) | 2026-12-24 |
+| 45 | [VALIDANAGRAM - Valid Anagram](https://www.codechef.com/practice/course/strings/STRINGS/problems/VALIDANAGRAM) | 850 | Untagged | [java](../../Solutions/CodeChef/VALIDANAGRAM%20-%20Valid%20Anagram.java) | 2026-12-23 |
+| 46 | [LARGESECOND - Largest and Second Largest](https://www.codechef.com/practice/course/arrays/ARRAYS/problems/LARGESECOND) | 928 | Untagged | [java](../../Solutions/CodeChef/LARGESECOND%20-%20Largest%20and%20Second%20Largest.java) | 2026-12-18 |
+| 47 | [WCC - World Chess Championship](https://www.codechef.com/practice/course/strings/STRINGS/problems/WCC) | 935 | Untagged | [java](../../Solutions/CodeChef/WCC%20-%20World%20Chess%20Championship.java) | 2026-12-23 |
+| 48 | [SQUIDRULE - The Squid Game](https://www.codechef.com/practice/course/arrays/ARRAYS/problems/SQUIDRULE) | 970 | Untagged | [java](../../Solutions/CodeChef/SQUIDRULE%20-%20The%20Squid%20Game.java) | 2026-12-18 |
+| 49 | [DOLL - Red Light, Green Light](https://www.codechef.com/practice/course/arrays/ARRAYS/problems/DOLL) | 984 | Untagged | [java](../../Solutions/CodeChef/DOLL%20-%20Red%20Light%2C%20Green%20Light.java) | 2026-12-18 |
+| 50 | [LAPIN - Lapindromes](https://www.codechef.com/practice/course/strings-intermediate/STRINGSP02/problems/LAPIN) | 1159 | Untagged | [java](../../Solutions/CodeChef/LAPIN%20-%20Lapindromes.java) | 2026-12-23 |
+| 51 | [PASSWD - Password](https://www.codechef.com/practice/course/strings-intermediate/STRINGSP02/problems/PASSWD) | 1470 | Untagged | [java](../../Solutions/CodeChef/PASSWD%20-%20Password.java) | 2026-12-24 |

@@ -475,6 +475,481 @@
       "firstSolved": "2026-12-20",
       "lastSolved": "2026-12-20",
       "lastSolvedAt": "2026-12-20T06:50:44.000Z"
+    },
+    "codechef:AMR15A": {
+      "platform": "codechef",
+      "id": "AMR15A",
+      "name": "Mahasena",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/AMR15A",
+      "difficulty": 720,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/AMR15A - Mahasena.java"
+      },
+      "codeHash": {
+        "java": "d6877c23"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T06:56:55.000Z"
+    },
+    "codechef:CREDCOINS": {
+      "platform": "codechef",
+      "id": "CREDCOINS",
+      "name": "CRED Coins",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/CREDCOINS",
+      "difficulty": 539,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/CREDCOINS - CRED Coins.java"
+      },
+      "codeHash": {
+        "java": "8cab8a45"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T07:04:37.000Z"
+    },
+    "codechef:WATERFILLING": {
+      "platform": "codechef",
+      "id": "WATERFILLING",
+      "name": "Water Filling",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/WATERFILLING",
+      "difficulty": 541,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/WATERFILLING - Water Filling.java"
+      },
+      "codeHash": {
+        "java": "2945f399"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T07:18:56.000Z"
+    },
+    "codechef:SALESEASON": {
+      "platform": "codechef",
+      "id": "SALESEASON",
+      "name": "Sale Season",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/SALESEASON",
+      "difficulty": 541,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/SALESEASON - Sale Season.java"
+      },
+      "codeHash": {
+        "java": "d32be4f3"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T07:30:01.000Z"
+    },
+    "codechef:MINPIZZA": {
+      "platform": "codechef",
+      "id": "MINPIZZA",
+      "name": "Minimum Pizzas",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/MINPIZZA",
+      "difficulty": 546,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/MINPIZZA - Minimum Pizzas.java"
+      },
+      "codeHash": {
+        "java": "25632e2b"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T16:44:42.000Z"
+    },
+    "codechef:CHEFGAMES": {
+      "platform": "codechef",
+      "id": "CHEFGAMES",
+      "name": "Chefland Games",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/CHEFGAMES",
+      "difficulty": 550,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/CHEFGAMES - Chefland Games.java"
+      },
+      "codeHash": {
+        "java": "3fd586e0"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T16:56:48.000Z"
+    },
+    "codechef:EXPERT": {
+      "platform": "codechef",
+      "id": "EXPERT",
+      "name": "Expert Setter",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/EXPERT",
+      "difficulty": 561,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/EXPERT - Expert Setter.java"
+      },
+      "codeHash": {
+        "java": "5307c49c"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T17:04:55.000Z"
+    },
+    "codechef:HELIUM3": {
+      "platform": "codechef",
+      "id": "HELIUM3",
+      "name": "Chef and NextGen",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/HELIUM3",
+      "difficulty": 562,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/HELIUM3 - Chef and NextGen.java"
+      },
+      "codeHash": {
+        "java": "744f488b"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T17:14:45.000Z"
+    },
+    "codechef:SUGARCANE": {
+      "platform": "codechef",
+      "id": "SUGARCANE",
+      "name": "Sugarcane Juice Business",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/SUGARCANE",
+      "difficulty": 563,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/SUGARCANE - Sugarcane Juice Business.java"
+      },
+      "codeHash": {
+        "java": "de43a1cd"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T17:24:55.000Z"
+    },
+    "codechef:NOTEBOOK": {
+      "platform": "codechef",
+      "id": "NOTEBOOK",
+      "name": "Count the Notebooks",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/NOTEBOOK",
+      "difficulty": 563,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/NOTEBOOK - Count the Notebooks.java"
+      },
+      "codeHash": {
+        "java": "36fdb1be"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T17:32:00.000Z"
+    },
+    "codechef:CHEFCAND": {
+      "platform": "codechef",
+      "id": "CHEFCAND",
+      "name": "Chef and Candies",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/CHEFCAND",
+      "difficulty": 570,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/CHEFCAND - Chef and Candies.java"
+      },
+      "codeHash": {
+        "java": "faf76834"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T17:45:21.000Z"
+    },
+    "codechef:TITLECASE": {
+      "platform": "codechef",
+      "id": "TITLECASE",
+      "name": "Convert String to Title Case",
+      "url": "https://www.codechef.com/practice/course/strings/STRINGS/problems/TITLECASE",
+      "difficulty": 850,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/TITLECASE - Convert String to Title Case.java"
+      },
+      "codeHash": {
+        "java": "23454951"
+      },
+      "firstSolved": "2026-12-21",
+      "lastSolved": "2026-12-21",
+      "lastSolvedAt": "2026-12-21T14:06:20.000Z"
+    },
+    "codechef:FLOW004": {
+      "platform": "codechef",
+      "id": "FLOW004",
+      "name": "First and Last Digit",
+      "url": "https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/FLOW004",
+      "difficulty": 420,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/FLOW004 - First and Last Digit.java"
+      },
+      "codeHash": {
+        "java": "2e1e3c6f"
+      },
+      "firstSolved": "2026-12-22",
+      "lastSolved": "2026-12-22",
+      "lastSolvedAt": "2026-12-22T17:09:53.000Z"
+    },
+    "codechef:LUCKYSEVEN": {
+      "platform": "codechef",
+      "id": "LUCKYSEVEN",
+      "name": "Lucky Seven",
+      "url": "https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/LUCKYSEVEN",
+      "difficulty": 460,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/LUCKYSEVEN - Lucky Seven.java"
+      },
+      "codeHash": {
+        "java": "09eb5c84"
+      },
+      "firstSolved": "2026-12-22",
+      "lastSolved": "2026-12-22",
+      "lastSolvedAt": "2026-12-22T17:15:41.000Z"
+    },
+    "codechef:START01": {
+      "platform": "codechef",
+      "id": "START01",
+      "name": "Number Mirror",
+      "url": "https://www.codechef.com/practice/course/java/PJA01/problems/START01",
+      "difficulty": 420,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/START01 - Number Mirror.java"
+      },
+      "codeHash": {
+        "java": "9dc62640"
+      },
+      "firstSolved": "2026-12-22",
+      "lastSolved": "2026-12-22",
+      "lastSolvedAt": "2026-12-22T17:16:41.000Z"
+    },
+    "codechef:PRB01": {
+      "platform": "codechef",
+      "id": "PRB01",
+      "name": "Primality Test",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/PRB01",
+      "difficulty": 850,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/PRB01 - Primality Test.java"
+      },
+      "codeHash": {
+        "java": "3c2a51e2"
+      },
+      "firstSolved": "2026-12-22",
+      "lastSolved": "2026-12-22",
+      "lastSolvedAt": "2026-12-22T17:39:08.000Z"
+    },
+    "codechef:SEARCHINARR": {
+      "platform": "codechef",
+      "id": "SEARCHINARR",
+      "name": "Search an element in an array",
+      "url": "https://www.codechef.com/practice/course/arrays/ARRAYS/problems/SEARCHINARR",
+      "difficulty": 600,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/SEARCHINARR - Search an element in an array.java"
+      },
+      "codeHash": {
+        "java": "6df1e716"
+      },
+      "firstSolved": "2026-12-22",
+      "lastSolved": "2026-12-22",
+      "lastSolvedAt": "2026-12-22T17:43:54.000Z"
+    },
+    "codechef:WCC": {
+      "platform": "codechef",
+      "id": "WCC",
+      "name": "World Chess Championship",
+      "url": "https://www.codechef.com/practice/course/strings/STRINGS/problems/WCC",
+      "difficulty": 935,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/WCC - World Chess Championship.java"
+      },
+      "codeHash": {
+        "java": "42e32bfb"
+      },
+      "firstSolved": "2026-12-23",
+      "lastSolved": "2026-12-23",
+      "lastSolvedAt": "2026-12-23T10:36:49.000Z"
+    },
+    "codechef:PASSWD": {
+      "platform": "codechef",
+      "id": "PASSWD",
+      "name": "Password",
+      "url": "https://www.codechef.com/practice/course/strings-intermediate/STRINGSP02/problems/PASSWD",
+      "difficulty": 1470,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/PASSWD - Password.java"
+      },
+      "codeHash": {
+        "java": "788cdd77"
+      },
+      "firstSolved": "2026-12-24",
+      "lastSolved": "2026-12-24",
+      "lastSolvedAt": "2026-12-23T18:51:37.000Z"
+    },
+    "codechef:ANAGRAMP": {
+      "platform": "codechef",
+      "id": "ANAGRAMP",
+      "name": "Check if a string is anagram of another",
+      "url": "https://www.codechef.com/practice/course/strings-intermediate/STRINGSP02/problems/ANAGRAMP",
+      "difficulty": 850,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/ANAGRAMP - Check if a string is anagram of another.java"
+      },
+      "codeHash": {
+        "java": "3222c3c6"
+      },
+      "firstSolved": "2026-12-23",
+      "lastSolved": "2026-12-23",
+      "lastSolvedAt": "2026-12-23T17:48:03.000Z"
+    },
+    "codechef:ROTATESTRING": {
+      "platform": "codechef",
+      "id": "ROTATESTRING",
+      "name": "Rotate String",
+      "url": "https://www.codechef.com/practice/course/strings-intermediate/STRINGSP02/problems/ROTATESTRING",
+      "difficulty": 850,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/ROTATESTRING - Rotate String.java"
+      },
+      "codeHash": {
+        "java": "32ac53b8"
+      },
+      "firstSolved": "2026-12-23",
+      "lastSolved": "2026-12-23",
+      "lastSolvedAt": "2026-12-23T17:31:09.000Z"
+    },
+    "codechef:REVERSEWORD": {
+      "platform": "codechef",
+      "id": "REVERSEWORD",
+      "name": "Reverse Words in a String",
+      "url": "https://www.codechef.com/practice/course/strings-intermediate/STRINGSP02/problems/REVERSEWORD",
+      "difficulty": 850,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/REVERSEWORD - Reverse Words in a String.java"
+      },
+      "codeHash": {
+        "java": "c7b910c1"
+      },
+      "firstSolved": "2026-12-23",
+      "lastSolved": "2026-12-23",
+      "lastSolvedAt": "2026-12-23T16:53:58.000Z"
+    },
+    "codechef:STRTONUM": {
+      "platform": "codechef",
+      "id": "STRTONUM",
+      "name": "Convert string to number",
+      "url": "https://www.codechef.com/practice/course/strings-intermediate/STRINGSP02/problems/STRTONUM",
+      "difficulty": 750,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/STRTONUM - Convert string to number.java"
+      },
+      "codeHash": {
+        "java": "416181d3"
+      },
+      "firstSolved": "2026-12-23",
+      "lastSolved": "2026-12-23",
+      "lastSolvedAt": "2026-12-23T16:37:02.000Z"
+    },
+    "codechef:LAPIN": {
+      "platform": "codechef",
+      "id": "LAPIN",
+      "name": "Lapindromes",
+      "url": "https://www.codechef.com/practice/course/strings-intermediate/STRINGSP02/problems/LAPIN",
+      "difficulty": 1159,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/LAPIN - Lapindromes.java"
+      },
+      "codeHash": {
+        "java": "ea911cad"
+      },
+      "firstSolved": "2026-12-23",
+      "lastSolved": "2026-12-23",
+      "lastSolvedAt": "2026-12-23T16:24:41.000Z"
+    },
+    "codechef:DNASTORAGE": {
+      "platform": "codechef",
+      "id": "DNASTORAGE",
+      "name": "DNA Storage",
+      "url": "https://www.codechef.com/practice/course/strings/STRINGS/problems/DNASTORAGE",
+      "difficulty": 801,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/DNASTORAGE - DNA Storage.java"
+      },
+      "codeHash": {
+        "java": "2ba8e7d3"
+      },
+      "firstSolved": "2026-12-23",
+      "lastSolved": "2026-12-23",
+      "lastSolvedAt": "2026-12-23T15:54:04.000Z"
     }
   },
   "generatedFiles": [
@@ -489,6 +964,8 @@
     "Platforms/CodeChef/By Rating/0700-0799.md",
     "Platforms/CodeChef/By Rating/0800-0899.md",
     "Platforms/CodeChef/By Rating/0900-0999.md",
+    "Platforms/CodeChef/By Rating/1100-1199.md",
+    "Platforms/CodeChef/By Rating/1400-1499.md",
     "Platforms/CodeChef/By Topic/Untagged.md",
     "Platforms/CodeChef/README.md",
     "README.md"

@@ -1,0 +1,496 @@
+{
+  "version": 1,
+  "problems": {
+    "codechef:INSTNOODLE": {
+      "platform": "codechef",
+      "id": "INSTNOODLE",
+      "name": "Chef and Instant Noodles",
+      "url": "https://www.codechef.com/practice/course/java/PJA01/problems/INSTNOODLE",
+      "difficulty": 456,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/INSTNOODLE - Chef and Instant Noodles.java"
+      },
+      "codeHash": {
+        "java": "76a8168e"
+      },
+      "firstSolved": "2026-09-29",
+      "lastSolved": "2026-09-29",
+      "lastSolvedAt": "2026-09-29T13:40:02.000Z"
+    },
+    "codechef:CCLEARN": {
+      "platform": "codechef",
+      "id": "CCLEARN",
+      "name": "CodeChef Learn Problem Solving",
+      "url": "https://www.codechef.com/practice/course/java/PJA01/problems/CCLEARN",
+      "difficulty": 287,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/CCLEARN - CodeChef Learn Problem Solving.java"
+      },
+      "codeHash": {
+        "java": "e6047ad5"
+      },
+      "firstSolved": "2026-09-29",
+      "lastSolved": "2026-09-29",
+      "lastSolvedAt": "2026-09-29T13:44:52.000Z"
+    },
+    "codechef:CBSPEED": {
+      "platform": "codechef",
+      "id": "CBSPEED",
+      "name": "Chef and Brain Speed",
+      "url": "https://www.codechef.com/practice/course/java/PJA03/problems/CBSPEED",
+      "difficulty": 288,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/CBSPEED - Chef and Brain Speed.java"
+      },
+      "codeHash": {
+        "java": "72beb86f"
+      },
+      "firstSolved": "2026-09-30",
+      "lastSolved": "2026-09-30",
+      "lastSolvedAt": "2026-09-30T08:06:29.000Z"
+    },
+    "codechef:MARKSTW": {
+      "platform": "codechef",
+      "id": "MARKSTW",
+      "name": "Alice and Marks",
+      "url": "https://www.codechef.com/practice/course/java/PJA03/problems/MARKSTW",
+      "difficulty": 362,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/MARKSTW - Alice and Marks.java"
+      },
+      "codeHash": {
+        "java": "2923c8f2"
+      },
+      "firstSolved": "2026-09-30",
+      "lastSolved": "2026-09-30",
+      "lastSolvedAt": "2026-09-30T08:09:24.000Z"
+    },
+    "codechef:ONEFULPAIRS": {
+      "platform": "codechef",
+      "id": "ONEFULPAIRS",
+      "name": "Oneful Pairs",
+      "url": "https://www.codechef.com/practice/course/java/PJA03/problems/ONEFULPAIRS",
+      "difficulty": 374,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/ONEFULPAIRS - Oneful Pairs.java"
+      },
+      "codeHash": {
+        "java": "aff7b3b2"
+      },
+      "firstSolved": "2026-09-30",
+      "lastSolved": "2026-09-30",
+      "lastSolvedAt": "2026-09-30T08:20:28.000Z"
+    },
+    "codechef:FLOW001": {
+      "platform": "codechef",
+      "id": "FLOW001",
+      "name": "Add Two Numbers",
+      "url": "https://www.codechef.com/practice/course/java/PJA05/problems/FLOW001",
+      "difficulty": 400,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/FLOW001 - Add Two Numbers.java"
+      },
+      "codeHash": {
+        "java": "521b1df0"
+      },
+      "firstSolved": "2026-09-30",
+      "lastSolved": "2026-09-30",
+      "lastSolvedAt": "2026-09-30T13:31:50.000Z"
+    },
+    "codechef:GDTURN": {
+      "platform": "codechef",
+      "id": "GDTURN",
+      "name": "Good Turn",
+      "url": "https://www.codechef.com/practice/course/java/PJA05/problems/GDTURN",
+      "difficulty": 238,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/GDTURN - Good Turn.java"
+      },
+      "codeHash": {
+        "java": "9023a11d"
+      },
+      "firstSolved": "2026-09-30",
+      "lastSolved": "2026-09-30",
+      "lastSolvedAt": "2026-09-30T13:35:36.000Z"
+    },
+    "codechef:WATERCONS": {
+      "platform": "codechef",
+      "id": "WATERCONS",
+      "name": "Water Consumption",
+      "url": "https://www.codechef.com/practice/course/java/PJA05/problems/WATERCONS",
+      "difficulty": 254,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/WATERCONS - Water Consumption.java"
+      },
+      "codeHash": {
+        "java": "c48e17f7"
+      },
+      "firstSolved": "2026-12-15",
+      "lastSolved": "2026-12-15",
+      "lastSolvedAt": "2026-12-15T12:39:40.000Z"
+    },
+    "codechef:LARGESECOND": {
+      "platform": "codechef",
+      "id": "LARGESECOND",
+      "name": "Largest and Second Largest",
+      "url": "https://www.codechef.com/practice/course/arrays/ARRAYS/problems/LARGESECOND",
+      "difficulty": 928,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/LARGESECOND - Largest and Second Largest.java"
+      },
+      "codeHash": {
+        "java": "a4e929a3"
+      },
+      "firstSolved": "2026-12-18",
+      "lastSolved": "2026-12-18",
+      "lastSolvedAt": "2026-12-18T05:24:10.000Z"
+    },
+    "codechef:UWCOI20A": {
+      "platform": "codechef",
+      "id": "UWCOI20A",
+      "name": "Find maximum in an Array",
+      "url": "https://www.codechef.com/practice/course/arrays/ARRAYS/problems/UWCOI20A",
+      "difficulty": 650,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/UWCOI20A - Find maximum in an Array.java"
+      },
+      "codeHash": {
+        "java": "9a0da2d8"
+      },
+      "firstSolved": "2026-12-18",
+      "lastSolved": "2026-12-18",
+      "lastSolvedAt": "2026-12-18T05:33:49.000Z"
+    },
+    "codechef:OPMIN": {
+      "platform": "codechef",
+      "id": "OPMIN",
+      "name": "MIN To MAX",
+      "url": "https://www.codechef.com/practice/course/arrays/ARRAYS/problems/OPMIN",
+      "difficulty": 838,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/OPMIN - MIN To MAX.java"
+      },
+      "codeHash": {
+        "java": "d9089948"
+      },
+      "firstSolved": "2026-12-18",
+      "lastSolved": "2026-12-18",
+      "lastSolvedAt": "2026-12-18T06:16:35.000Z"
+    },
+    "codechef:DOLL": {
+      "platform": "codechef",
+      "id": "DOLL",
+      "name": "Red Light, Green Light",
+      "url": "https://www.codechef.com/practice/course/arrays/ARRAYS/problems/DOLL",
+      "difficulty": 984,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/DOLL - Red Light, Green Light.java"
+      },
+      "codeHash": {
+        "java": "d528bcc2"
+      },
+      "firstSolved": "2026-12-18",
+      "lastSolved": "2026-12-18",
+      "lastSolvedAt": "2026-12-18T06:25:01.000Z"
+    },
+    "codechef:RATINGINPRAC": {
+      "platform": "codechef",
+      "id": "RATINGINPRAC",
+      "name": "Difficulty Rating Order",
+      "url": "https://www.codechef.com/practice/course/arrays/ARRAYS/problems/RATINGINPRAC",
+      "difficulty": 740,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/RATINGINPRAC - Difficulty Rating Order.java"
+      },
+      "codeHash": {
+        "java": "a719543c"
+      },
+      "firstSolved": "2026-12-18",
+      "lastSolved": "2026-12-18",
+      "lastSolvedAt": "2026-12-18T06:39:20.000Z"
+    },
+    "codechef:SQUIDRULE": {
+      "platform": "codechef",
+      "id": "SQUIDRULE",
+      "name": "The Squid Game",
+      "url": "https://www.codechef.com/practice/course/arrays/ARRAYS/problems/SQUIDRULE",
+      "difficulty": 970,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/SQUIDRULE - The Squid Game.java"
+      },
+      "codeHash": {
+        "java": "3864481b"
+      },
+      "firstSolved": "2026-12-18",
+      "lastSolved": "2026-12-18",
+      "lastSolvedAt": "2026-12-18T06:46:28.000Z"
+    },
+    "codechef:MAXCONSECU": {
+      "platform": "codechef",
+      "id": "MAXCONSECU",
+      "name": "Chef and Consecutive Ones",
+      "url": "https://www.codechef.com/practice/course/arrays/ARRAYS/problems/MAXCONSECU",
+      "difficulty": 750,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/MAXCONSECU - Chef and Consecutive Ones.java"
+      },
+      "codeHash": {
+        "java": "d4d450ad"
+      },
+      "firstSolved": "2026-12-18",
+      "lastSolved": "2026-12-18",
+      "lastSolvedAt": "2026-12-18T07:07:25.000Z"
+    },
+    "codechef:SUMM": {
+      "platform": "codechef",
+      "id": "SUMM",
+      "name": "Sum it",
+      "url": "https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/SUMM",
+      "difficulty": 308,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/SUMM - Sum it.java"
+      },
+      "codeHash": {
+        "java": "2f080875"
+      },
+      "firstSolved": "2026-12-18",
+      "lastSolved": "2026-12-18",
+      "lastSolvedAt": "2026-12-18T07:59:59.000Z"
+    },
+    "codechef:CHOPRT": {
+      "platform": "codechef",
+      "id": "CHOPRT",
+      "name": "Chef And Operators",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/CHOPRT",
+      "difficulty": 520,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/CHOPRT - Chef And Operators.java"
+      },
+      "codeHash": {
+        "java": "b3ed96d7"
+      },
+      "firstSolved": "2026-12-18",
+      "lastSolved": "2026-12-18",
+      "lastSolvedAt": "2026-12-18T08:05:52.000Z"
+    },
+    "codechef:FLOW006": {
+      "platform": "codechef",
+      "id": "FLOW006",
+      "name": "Sum of Digits",
+      "url": "https://www.codechef.com/practice/course/basic-math/BASICMATH/problems/FLOW006",
+      "difficulty": 420,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/FLOW006 - Sum of Digits.java"
+      },
+      "codeHash": {
+        "java": "038a7f93"
+      },
+      "firstSolved": "2026-12-18",
+      "lastSolved": "2026-12-18",
+      "lastSolvedAt": "2026-12-18T08:20:28.000Z"
+    },
+    "codechef:FLOW007": {
+      "platform": "codechef",
+      "id": "FLOW007",
+      "name": "Reverse The Number",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/FLOW007",
+      "difficulty": 420,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/FLOW007 - Reverse The Number.java"
+      },
+      "codeHash": {
+        "java": "353632ec"
+      },
+      "firstSolved": "2026-12-19",
+      "lastSolved": "2026-12-19",
+      "lastSolvedAt": "2026-12-19T10:04:16.000Z"
+    },
+    "codechef:FLOW017": {
+      "platform": "codechef",
+      "id": "FLOW017",
+      "name": "Second Largest",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/FLOW017",
+      "difficulty": 520,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/FLOW017 - Second Largest.java"
+      },
+      "codeHash": {
+        "java": "dde1fd8b"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T06:04:13.000Z"
+    },
+    "codechef:AVGPROBLEM": {
+      "platform": "codechef",
+      "id": "AVGPROBLEM",
+      "name": "Greater Average",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/AVGPROBLEM",
+      "difficulty": 500,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/AVGPROBLEM - Greater Average.java"
+      },
+      "codeHash": {
+        "java": "3e0c80b3"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T06:14:33.000Z"
+    },
+    "codechef:SUBSCRIBE_": {
+      "platform": "codechef",
+      "id": "SUBSCRIBE_",
+      "name": "Subscriptions",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/SUBSCRIBE_",
+      "difficulty": 504,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/SUBSCRIBE_ - Subscriptions.java"
+      },
+      "codeHash": {
+        "java": "a4ee8ce3"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T06:27:18.000Z"
+    },
+    "codechef:JASSIGNMENTS": {
+      "platform": "codechef",
+      "id": "JASSIGNMENTS",
+      "name": "Janmansh and Assignments",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/JASSIGNMENTS",
+      "difficulty": 513,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/JASSIGNMENTS - Janmansh and Assignments.java"
+      },
+      "codeHash": {
+        "java": "a4b2ebc7"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T06:33:22.000Z"
+    },
+    "codechef:EXAMCHEF": {
+      "platform": "codechef",
+      "id": "EXAMCHEF",
+      "name": "Exams",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/EXAMCHEF",
+      "difficulty": 519,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/EXAMCHEF - Exams.java"
+      },
+      "codeHash": {
+        "java": "4ea59eb4"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T06:43:02.000Z"
+    },
+    "codechef:OFFICE": {
+      "platform": "codechef",
+      "id": "OFFICE",
+      "name": "Chef in his Office",
+      "url": "https://www.codechef.com/practice/course/logical-problems/DIFF800/problems/OFFICE",
+      "difficulty": 532,
+      "topics": [
+        "Untagged"
+      ],
+      "solutions": {
+        "java": "Solutions/CodeChef/OFFICE - Chef in his Office.java"
+      },
+      "codeHash": {
+        "java": "93dcfaba"
+      },
+      "firstSolved": "2026-12-20",
+      "lastSolved": "2026-12-20",
+      "lastSolvedAt": "2026-12-20T06:50:44.000Z"
+    }
+  },
+  "generatedFiles": [
+    "All Problems/By Platform/CodeChef.md",
+    "All Problems/By Topic/Untagged.md",
+    "All Problems/README.md",
+    "Platforms/CodeChef/By Rating/0200-0299.md",
+    "Platforms/CodeChef/By Rating/0300-0399.md",
+    "Platforms/CodeChef/By Rating/0400-0499.md",
+    "Platforms/CodeChef/By Rating/0500-0599.md",
+    "Platforms/CodeChef/By Rating/0600-0699.md",
+    "Platforms/CodeChef/By Rating/0700-0799.md",
+    "Platforms/CodeChef/By Rating/0800-0899.md",
+    "Platforms/CodeChef/By Rating/0900-0999.md",
+    "Platforms/CodeChef/By Topic/Untagged.md",
+    "Platforms/CodeChef/README.md",
+    "README.md"
+  ]
+}
